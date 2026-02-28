@@ -1,0 +1,22 @@
+[
+  {
+    "question": "How long does shipping take?",
+    "answer": "Shipping times vary by destination: USA 7-10 days, Europe 5-8 days, Asia 3-5 days. Express shipping (DHL/FedEx) takes 2-3 days."
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "We accept returns within 30 days of delivery. Products must be unused and in original packaging. Return shipping costs are covered by the buyer unless the item is defective."
+  },
+  {
+    "question": "Do you offer samples?",
+    "answer": "Yes, we offer samples for most products. Sample cost is $50-100 depending on the product, which is refundable with first bulk order."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept T/T bank transfer, L/C, PayPal (for small orders), and Western Union."
+  },
+  {
+    "question": "Do you provide custom packaging?",
+    "answer": "Yes, we offer custom packaging services. Minimum order quantity for custom packaging is 1000 units. Please contact our sales team for details."
+  }
+]
